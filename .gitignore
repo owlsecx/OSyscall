@@ -1,0 +1,6 @@
+/OSyscall
+*.exe
+*.test
+*.out
+dist/
+build/
