@@ -156,7 +156,7 @@ const (
 	APPNAME = "OSyscall"
 	SUITE   = "Owl System Suite"
 	SUBLINE = "x86_64 syscall reference · security notes · live /proc view"
-	VERSION = "1.0"
+	VERSION = "2.0.0"
 	AUTHOR  = "khaled.s.haddad"
 	WEBSITE = "owlsec.org"
 )

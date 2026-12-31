@@ -61,7 +61,7 @@ func doLookupNum() {
 	if s, ok := numIdx[n]; ok {
 		showEntry(s)
 	} else {
-		errMsg(fmt.Sprintf("syscall %d not in local table (%d entries)", n, len(syscalls)))
+		errMsg(fmt.Sprintf("no x86_64 syscall has the number %d (table of Linux 6.12, %d entries)", n, len(syscalls)))
 	}
 	pause()
 }

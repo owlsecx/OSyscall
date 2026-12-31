@@ -138,7 +138,7 @@ func main() {
 		if s, ok := numIdx[*fNum]; ok {
 			showEntry(s)
 		} else {
-			errMsg(fmt.Sprintf("syscall %d not in table", *fNum))
+			errMsg(fmt.Sprintf("no x86_64 syscall has the number %d (table of Linux 6.12)", *fNum))
 			os.Exit(1)
 		}
 	case *fName != "":
